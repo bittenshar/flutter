@@ -1,0 +1,14 @@
+2025/12/24-13:04:48.983 165bb8 Reusing MANIFEST /private/var/folders/bk/0vx26wms4q78rps660npq9480000gn/T/flutter_tools.zk8dyr/flutter_tools_chrome_device.vj7zaY/Default/IndexedDB/http_localhost_55359.indexeddb.leveldb/MANIFEST-000001
+2025/12/24-13:04:48.985 165bb8 Recovering log #16
+2025/12/24-13:04:48.986 165bb8 Reusing old log /private/var/folders/bk/0vx26wms4q78rps660npq9480000gn/T/flutter_tools.zk8dyr/flutter_tools_chrome_device.vj7zaY/Default/IndexedDB/http_localhost_55359.indexeddb.leveldb/000016.log 
+2025/12/24-13:04:48.986 165bb8 Delete type=2 #14
+2025/12/24-13:04:49.009 165bb8 Level-0 table #21: started
+2025/12/24-13:04:49.011 165bb8 Level-0 table #21: 644 bytes OK
+2025/12/24-13:04:49.012 165bb8 Delete type=0 #16
+2025/12/24-13:04:49.013 165bb8 Manual compaction at level-0 from '\x00\x0a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0a\x00\x00\x05' @ 325 : 1
+2025/12/24-13:04:49.013 165bb8 Compacting 1@0 + 1@1 files
+2025/12/24-13:04:49.014 165bb8 Generated table #22@0: 95 keys, 2902 bytes
+2025/12/24-13:04:49.014 165bb8 Compacted 1@0 + 1@1 files => 2902 bytes
+2025/12/24-13:04:49.015 165bb8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/24-13:04:49.016 165bb8 Delete type=2 #21
+2025/12/24-13:04:49.016 165bb8 Manual compaction at level-0 from '\x00\x0a\x00\x00\x05' @ 325 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at (end)

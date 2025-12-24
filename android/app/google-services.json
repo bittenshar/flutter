@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "134692476004",
+    "project_id": "work-connect-nodejs2",
+    "storage_bucket": "work-connect-nodejs2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134692476004:android:b87284c227782b60e6bb71",
+        "android_client_info": {
+          "package_name": "com.mrmad.dhruv.talent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf1AiSJXN6fT9HNbs_nGgdwbtljOdCmPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
